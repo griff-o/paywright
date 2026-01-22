@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="1.5512959999999998">
+<testsuite name="smoke\health.spec.ts" timestamp="2026-01-08T21:54:12.352Z" hostname="" tests="1" failures="0" skipped="0" time="0.165" errors="0">
+<testcase name="@smoke › GET graph/all returns top level json keys and arrays" classname="smoke\health.spec.ts" time="0.165">
+</testcase>
+</testsuite>
+</testsuites>
